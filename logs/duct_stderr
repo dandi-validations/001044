@@ -1,0 +1,194 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:00:47,518 [    INFO] Validating 162 files
+2026-12-13 04:00:57,913 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:00:57,949 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:00:58,107 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:00:58,635 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:00:58,864 [    INFO] [1/162] sub-RatD17/sub-RatD17_ses-20231031-ictal2_ecephys.nwb: 1 issue
+2026-12-13 04:00:58,865 [    INFO] [2/162] sub-RatD17/sub-RatD17_ses-20240107-non_ecephys.nwb: 1 issue
+2026-12-13 04:00:59,099 [    INFO] [3/162] sub-RatD17/sub-RatD17_ses-20231030-non_ecephys.nwb: 1 issue
+2026-12-13 04:00:59,385 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:00:59,552 [    INFO] [4/162] sub-RatD17/sub-RatD17_ses-20240102-non_ecephys.nwb: 1 issue
+2026-12-13 04:00:59,851 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:00:59,854 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:00:59,960 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:01:00,379 [    INFO] [5/162] sub-RatD17/sub-RatD17_ses-20231104-ictal3_ecephys.nwb: 1 issue
+2026-12-13 04:01:01,072 [    INFO] [6/162] sub-RatD17/sub-RatD17_ses-20231101-ictal6_ecephys.nwb: 1 issue
+2026-12-13 04:01:01,425 [    INFO] [7/162] sub-RatD17/sub-RatD17_ses-20240104-ictal9_ecephys.nwb: 1 issue
+2026-12-13 04:01:01,603 [    INFO] [8/162] sub-RatD17/sub-RatD17_ses-20231102-ictal8_ecephys.nwb: 1 issue
+2026-12-13 04:01:01,637 [    INFO] [9/162] sub-RatD17/sub-RatD17_ses-20231105-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:03,209 [    INFO] [10/162] sub-RatR3/sub-RatR3_ses-20220116-ictal6_ecephys.nwb: 1 issue
+2026-12-13 04:01:04,367 [    INFO] [11/162] sub-RatR3/sub-RatR3_ses-20220118-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:04,777 [    INFO] [12/162] sub-RatR3/sub-RatR3_ses-20220119-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:05,291 [    INFO] [13/162] sub-RatD17/sub-RatD17_ses-20240105-ictal15_ecephys.nwb: 1 issue
+2026-12-13 04:01:06,289 [    INFO] [14/162] sub-RatR3/sub-RatR3_ses-20220315-ictal9_ecephys.nwb: 1 issue
+2026-12-13 04:01:07,036 [    INFO] [15/162] sub-RatR3/sub-RatR3_ses-20220117-ictal11_ecephys.nwb: 1 issue
+2026-12-13 04:01:07,770 [    INFO] [16/162] sub-RatR3/sub-RatR3_ses-20220317-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:01:08,138 [    INFO] [17/162] sub-RatR3/sub-RatR3_ses-20220316-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:13,391 [    INFO] [18/162] sub-RatR3/sub-RatR3_ses-20220320-ictal29_ecephys.nwb: 1 issue
+2026-12-13 04:01:13,840 [    INFO] [19/162] sub-RatR3/sub-RatR3_ses-20220318-ictal40_ecephys.nwb: 1 issue
+2026-12-13 04:01:16,507 [    INFO] [20/162] sub-RatC16/sub-RatC16_ses-20230817-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:01:16,901 [    INFO] [21/162] sub-RatR3/sub-RatR3_ses-20220314-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:17,052 [    INFO] [22/162] sub-RatC16/sub-RatC16_ses-20230816-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:01:17,110 [    INFO] [23/162] sub-RatC16/sub-RatC16_ses-20230818-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:17,208 [    INFO] [24/162] sub-RatC16/sub-RatC16_ses-20230819-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:17,242 [    INFO] [25/162] sub-RatC16/sub-RatC16_ses-20231102-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:17,432 [    INFO] [26/162] sub-RatR3/sub-RatR3_ses-20220115-ictal4_ecephys.nwb: 1 issue
+2026-12-13 04:01:19,214 [    INFO] [27/162] sub-RatC16/sub-RatC16_ses-20230821-ictal3_ecephys.nwb: 1 issue
+2026-12-13 04:01:24,790 [    INFO] [28/162] sub-RatR3/sub-RatR3_ses-20220319-ictal30_ecephys.nwb: 1 issue
+2026-12-13 04:01:27,293 [    INFO] [29/162] sub-RatC16/sub-RatC16_ses-20231031-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:01:27,612 [    INFO] [30/162] sub-RatC16/sub-RatC16_ses-20230822-ictal2_ecephys.nwb: 1 issue
+2026-12-13 04:01:27,879 [    INFO] [31/162] sub-RatC16/sub-RatC16_ses-20231101-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:28,034 [    INFO] [32/162] sub-RatC3/sub-RatC3_ses-20230827-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:28,145 [    INFO] [33/162] sub-RatC3/sub-RatC3_ses-20231026-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:28,369 [    INFO] [34/162] sub-RatC3/sub-RatC3_ses-20231020-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:29,833 [    INFO] [35/162] sub-RatC16/sub-RatC16_ses-20231030-ictal10_ecephys.nwb: 1 issue
+2026-12-13 04:01:30,632 [    INFO] [36/162] sub-RatC3/sub-RatC3_ses-20230826-ictal3_ecephys.nwb: 1 issue
+2026-12-13 04:01:30,831 [    INFO] [37/162] sub-RatC3/sub-RatC3_ses-20230823-ictal2_ecephys.nwb: 1 issue
+2026-12-13 04:01:31,759 [    INFO] [38/162] sub-RatC3/sub-RatC3_ses-20230824-ictal7_ecephys.nwb: 1 issue
+2026-12-13 04:01:33,028 [    INFO] [39/162] sub-RatR6/sub-RatR6_ses-20220424-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:33,035 [    INFO] [40/162] sub-RatC3/sub-RatC3_ses-20230821-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:34,725 [    INFO] [41/162] sub-RatC3/sub-RatC3_ses-20231023-ictal23_ecephys.nwb: 1 issue
+2026-12-13 04:01:35,392 [    INFO] [42/162] sub-RatC3/sub-RatC3_ses-20230825-ictal12_ecephys.nwb: 1 issue
+2026-12-13 04:01:37,144 [    INFO] [43/162] sub-RatR6/sub-RatR6_ses-20220201-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:01:37,572 [    INFO] [44/162] sub-RatR6/sub-RatR6_ses-20220428-ictal2_ecephys.nwb: 1 issue
+2026-12-13 04:01:38,089 [    INFO] [45/162] sub-RatR6/sub-RatR6_ses-20220129-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:38,309 [    INFO] [46/162] sub-RatR6/sub-RatR6_ses-20220430-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:38,327 [    INFO] [47/162] sub-RatR6/sub-RatR6_ses-20220202-ictal5_ecephys.nwb: 1 issue
+2026-12-13 04:01:39,559 [    INFO] [48/162] sub-RatC3/sub-RatC3_ses-20231024-ictal23_ecephys.nwb: 1 issue
+2026-12-13 04:01:40,223 [    INFO] [49/162] sub-RatR6/sub-RatR6_ses-20220427-ictal10_ecephys.nwb: 1 issue
+2026-12-13 04:01:42,407 [    INFO] [50/162] sub-RatR6/sub-RatR6_ses-20220128-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:42,441 [    INFO] [51/162] sub-RatZ11/sub-RatZ11_ses-20211117-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:42,585 [    INFO] [52/162] sub-RatZ11/sub-RatZ11_ses-20210916-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:01:42,592 [    INFO] [53/162] sub-RatZ11/sub-RatZ11_ses-20211118-ictal2_ecephys.nwb: 1 issue
+2026-12-13 04:01:42,668 [    INFO] [54/162] sub-RatZ11/sub-RatZ11_ses-20211119-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:01:42,770 [    INFO] [55/162] sub-RatZ11/sub-RatZ11_ses-20211120-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:01:42,773 [    INFO] [56/162] sub-RatZ11/sub-RatZ11_ses-20211121-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:42,919 [    INFO] [57/162] sub-RatR6/sub-RatR6_ses-20220127-ictal3_ecephys.nwb: 1 issue
+2026-12-13 04:01:45,098 [    INFO] [58/162] sub-RatZ11/sub-RatZ11_ses-20210921-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:45,756 [    INFO] [59/162] sub-RatZ11/sub-RatZ11_ses-20210917-ictal2_ecephys.nwb: 1 issue
+2026-12-13 04:01:45,940 [    INFO] [60/162] sub-RatZ11/sub-RatZ11_ses-20210918-ictal3_ecephys.nwb: 1 issue
+2026-12-13 04:01:46,246 [    INFO] [61/162] sub-RatC13/sub-RatC13_ses-20231218-ictal2_ecephys.nwb: 1 issue
+2026-12-13 04:01:46,264 [    INFO] [62/162] sub-RatZ11/sub-RatZ11_ses-20210915-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:46,328 [    INFO] [63/162] sub-RatC13/sub-RatC13_ses-20231110-ictal2_ecephys.nwb: 1 issue
+2026-12-13 04:01:46,604 [    INFO] [64/162] sub-RatZ11/sub-RatZ11_ses-20210919-ictal5_ecephys.nwb: 1 issue
+2026-12-13 04:01:46,902 [    INFO] [65/162] sub-RatZ11/sub-RatZ11_ses-20210920-ictal7_ecephys.nwb: 1 issue
+2026-12-13 04:01:47,578 [    INFO] [66/162] sub-RatC13/sub-RatC13_ses-20231214-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:01:48,395 [    INFO] [67/162] sub-RatC13/sub-RatC13_ses-20231216-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:48,680 [    INFO] [68/162] sub-RatC13/sub-RatC13_ses-20231217-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:48,882 [    INFO] [69/162] sub-RatC13/sub-RatC13_ses-20231107-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:49,463 [    INFO] [70/162] sub-RatC13/sub-RatC13_ses-20231215-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:01:49,590 [    INFO] [71/162] sub-RatC13/sub-RatC13_ses-20231112-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:01:49,854 [    INFO] [72/162] sub-RatC13/sub-RatC13_ses-20231109-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:50,709 [    INFO] [73/162] sub-RatC13/sub-RatC13_ses-20231106-ictal2_ecephys.nwb: 1 issue
+2026-12-13 04:01:50,965 [    INFO] [74/162] sub-RatC13/sub-RatC13_ses-20231219-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:01:51,139 [    INFO] [75/162] sub-RatC13/sub-RatC13_ses-20231108-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:01:51,245 [    INFO] [76/162] sub-RatC13/sub-RatC13_ses-20231213-ictal6_ecephys.nwb: 1 issue
+2026-12-13 04:01:51,325 [    INFO] [77/162] sub-RatR5/sub-RatR5_ses-20220222-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:01:52,427 [    INFO] [78/162] sub-RatR5/sub-RatR5_ses-20220226-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:52,763 [    INFO] [79/162] sub-RatR5/sub-RatR5_ses-20220225-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:53,642 [    INFO] [80/162] sub-RatR5/sub-RatR5_ses-20220421-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:54,296 [    INFO] [81/162] sub-RatR5/sub-RatR5_ses-20220420-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:54,482 [    INFO] [82/162] sub-RatR5/sub-RatR5_ses-20220423-ictal10_ecephys.nwb: 1 issue
+2026-12-13 04:01:54,816 [    INFO] [83/162] sub-RatI8/sub-RatI8_ses-20201018-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:01:55,399 [    INFO] [84/162] sub-RatR5/sub-RatR5_ses-20220224-ictal7_ecephys.nwb: 1 issue
+2026-12-13 04:01:55,653 [    INFO] [85/162] sub-RatR5/sub-RatR5_ses-20220422-ictal7_ecephys.nwb: 1 issue
+2026-12-13 04:01:56,035 [    INFO] [86/162] sub-RatI8/sub-RatI8_ses-20201225-ictal4_ecephys.nwb: 1 issue
+2026-12-13 04:01:57,412 [    INFO] [87/162] sub-RatI8/sub-RatI8_ses-20201019-non_ecephys.nwb: 1 issue
+2026-12-13 04:01:57,436 [    INFO] [88/162] sub-RatI8/sub-RatI8_ses-20201224-ictal2_ecephys.nwb: 1 issue
+2026-12-13 04:01:57,808 [    INFO] [89/162] sub-RatI8/sub-RatI8_ses-20201020-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:01:58,299 [    INFO] [90/162] sub-RatI8/sub-RatI8_ses-20201227-ictal5_ecephys.nwb: 1 issue
+2026-12-13 04:01:58,486 [    INFO] [91/162] sub-RatI8/sub-RatI8_ses-20201017-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:00,057 [    INFO] [92/162] sub-RatR5/sub-RatR5_ses-20220223-ictal21_ecephys.nwb: 1 issue
+2026-12-13 04:02:02,856 [    INFO] [93/162] sub-RatI8/sub-RatI8_ses-20201222-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:03,194 [    INFO] [94/162] sub-RatI8/sub-RatI8_ses-20201223-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:03,239 [    INFO] [95/162] sub-RatI8/sub-RatI8_ses-20201015-ictal3_ecephys.nwb: 1 issue
+2026-12-13 04:02:03,271 [    INFO] [96/162] sub-RatR2/sub-RatR2_ses-20220208-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:04,394 [    INFO] [97/162] sub-RatI8/sub-RatI8_ses-20201228-ictal6_ecephys.nwb: 1 issue
+2026-12-13 04:02:04,500 [    INFO] [98/162] sub-RatI8/sub-RatI8_ses-20201226-ictal6_ecephys.nwb: 1 issue
+2026-12-13 04:02:05,613 [    INFO] [99/162] sub-RatR2/sub-RatR2_ses-20220425-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:05,766 [    INFO] [100/162] sub-RatR2/sub-RatR2_ses-20220430-ictal11_ecephys.nwb: 1 issue
+2026-12-13 04:02:06,130 [    INFO] [101/162] sub-RatR2/sub-RatR2_ses-20220214-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:06,325 [    INFO] [102/162] sub-RatR2/sub-RatR2_ses-20220429-ictal12_ecephys.nwb: 1 issue
+2026-12-13 04:02:08,436 [    INFO] [103/162] sub-RatR2/sub-RatR2_ses-20220501-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:08,444 [    INFO] [104/162] sub-RatR2/sub-RatR2_ses-20220428-ictal6_ecephys.nwb: 1 issue
+2026-12-13 04:02:09,158 [    INFO] [105/162] sub-RatR2/sub-RatR2_ses-20220210-ictal8_ecephys.nwb: 1 issue
+2026-12-13 04:02:10,059 [    INFO] [106/162] sub-RatR2/sub-RatR2_ses-20220212-ictal17_ecephys.nwb: 1 issue
+2026-12-13 04:02:10,230 [    INFO] [107/162] sub-RatE5/sub-RatE5_ses-20190408-ictal6_ecephys.nwb: 1 issue
+2026-12-13 04:02:10,521 [    INFO] [108/162] sub-RatR2/sub-RatR2_ses-20220426-ictal10_ecephys.nwb: 1 issue
+2026-12-13 04:02:12,249 [    INFO] [109/162] sub-RatR2/sub-RatR2_ses-20220427-ictal22_ecephys.nwb: 1 issue
+2026-12-13 04:02:12,587 [    INFO] [110/162] sub-RatE5/sub-RatE5_ses-20190407-ictal14_ecephys.nwb: 1 issue
+2026-12-13 04:02:12,869 [    INFO] [111/162] sub-RatE5/sub-RatE5_ses-20190603-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:15,050 [    INFO] [112/162] sub-RatE5/sub-RatE5_ses-20190530-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:02:15,318 [    INFO] [113/162] sub-RatE5/sub-RatE5_ses-20190405-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:15,545 [    INFO] [114/162] sub-RatE5/sub-RatE5_ses-20190526-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:15,995 [    INFO] [115/162] sub-RatE5/sub-RatE5_ses-20190409-ictal4_ecephys.nwb: 1 issue
+2026-12-13 04:02:16,727 [    INFO] [116/162] sub-RatE5/sub-RatE5_ses-20190601-ictal6_ecephys.nwb: 1 issue
+2026-12-13 04:02:18,482 [    INFO] [117/162] sub-RatE5/sub-RatE5_ses-20190529-ictal14_ecephys.nwb: 1 issue
+2026-12-13 04:02:19,138 [    INFO] [118/162] sub-RatE5/sub-RatE5_ses-20190410-ictal14_ecephys.nwb: 1 issue
+2026-12-13 04:02:21,328 [    INFO] [119/162] sub-RatE5/sub-RatE5_ses-20190411-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:21,493 [    INFO] [120/162] sub-RatE5/sub-RatE5_ses-20190531-ictal3_ecephys.nwb: 1 issue
+2026-12-13 04:02:22,380 [    INFO] [121/162] sub-RatE5/sub-RatE5_ses-20190528-ictal26_ecephys.nwb: 1 issue
+2026-12-13 04:02:23,990 [    INFO] [122/162] sub-RatE5/sub-RatE5_ses-20190527-ictal25_ecephys.nwb: 1 issue
+2026-12-13 04:02:25,302 [    INFO] [123/162] sub-RatB6/sub-RatB6_ses-20230516-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:25,464 [    INFO] [124/162] sub-RatB6/sub-RatB6_ses-20230522-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:25,491 [    INFO] [125/162] sub-RatB6/sub-RatB6_ses-20230723-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:26,438 [    INFO] [126/162] sub-RatB6/sub-RatB6_ses-20230519-ictal6_ecephys.nwb: 1 issue
+2026-12-13 04:02:26,893 [    INFO] [127/162] sub-RatB6/sub-RatB6_ses-20230721-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:27,285 [    INFO] [128/162] sub-RatB6/sub-RatB6_ses-20230724-ictal9_ecephys.nwb: 1 issue
+2026-12-13 04:02:27,868 [    INFO] [129/162] sub-RatI7/sub-RatI7_ses-20200908-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:28,856 [    INFO] [130/162] sub-RatB6/sub-RatB6_ses-20230725-ictal10_ecephys.nwb: 1 issue
+2026-12-13 04:02:31,010 [    INFO] [131/162] sub-RatB6/sub-RatB6_ses-20230520-ictal24_ecephys.nwb: 1 issue
+2026-12-13 04:02:33,628 [    INFO] [132/162] sub-RatI7/sub-RatI7_ses-20201103-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:33,832 [    INFO] [133/162] sub-RatI7/sub-RatI7_ses-20201031-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:33,877 [    INFO] [134/162] sub-RatI7/sub-RatI7_ses-20201029-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:02:34,049 [    INFO] [135/162] sub-RatI7/sub-RatI7_ses-20200906-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:02:34,121 [    INFO] [136/162] sub-RatI7/sub-RatI7_ses-20201104-ictal2_ecephys.nwb: 1 issue
+2026-12-13 04:02:34,184 [    INFO] [137/162] sub-RatI7/sub-RatI7_ses-20200904-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:34,186 [    INFO] [138/162] sub-RatI7/sub-RatI7_ses-20201030-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:02:35,391 [    INFO] [139/162] sub-RatI7/sub-RatI7_ses-20200907-ictal7_ecephys.nwb: 1 issue
+2026-12-13 04:02:36,559 [    INFO] [140/162] sub-RatE2/sub-RatE2_ses-20190705-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:36,811 [    INFO] [141/162] sub-RatE2/sub-RatE2_ses-20190508-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:36,812 [    INFO] [142/162] sub-RatE2/sub-RatE2_ses-20190510-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:02:37,647 [    INFO] [143/162] sub-RatE2/sub-RatE2_ses-20190703-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:02:38,193 [    INFO] [144/162] sub-RatE2/sub-RatE2_ses-20190706-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:39,571 [    INFO] [145/162] sub-RatE2/sub-RatE2_ses-20190511-ictal6_ecephys.nwb: 1 issue
+2026-12-13 04:02:39,670 [    INFO] [146/162] sub-RatE2/sub-RatE2_ses-20190513-ictal4_ecephys.nwb: 1 issue
+2026-12-13 04:02:41,833 [    INFO] [147/162] sub-RatE2/sub-RatE2_ses-20190701-ictal16_ecephys.nwb: 1 issue
+2026-12-13 04:02:42,283 [    INFO] [148/162] sub-RatE2/sub-RatE2_ses-20190702-ictal7_ecephys.nwb: 1 issue
+2026-12-13 04:02:44,556 [    INFO] [149/162] sub-RatE2/sub-RatE2_ses-20190514-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:45,135 [    INFO] [150/162] sub-RatI4/sub-RatI4_ses-20200914-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:45,210 [    INFO] [151/162] sub-RatI4/sub-RatI4_ses-20201207-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:45,367 [    INFO] [152/162] sub-RatI4/sub-RatI4_ses-20201208-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:45,554 [    INFO] [153/162] sub-RatE2/sub-RatE2_ses-20190509-ictal5_ecephys.nwb: 1 issue
+2026-12-13 04:02:45,695 [    INFO] [154/162] sub-RatE2/sub-RatE2_ses-20190707-ictal2_ecephys.nwb: 1 issue
+2026-12-13 04:02:45,919 [    INFO] [155/162] sub-RatI4/sub-RatI4_ses-20200911-ictal5_ecephys.nwb: 1 issue
+2026-12-13 04:02:47,641 [    INFO] [156/162] sub-RatI4/sub-RatI4_ses-20200912-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:02:47,732 [    INFO] [157/162] sub-RatI4/sub-RatI4_ses-20201205-ictal4_ecephys.nwb: 1 issue
+2026-12-13 04:02:47,930 [    INFO] [158/162] sub-RatI4/sub-RatI4_ses-20200910-ictal1_ecephys.nwb: 1 issue
+2026-12-13 04:02:48,717 [    INFO] [159/162] sub-RatE2/sub-RatE2_ses-20190512-ictal16_ecephys.nwb: 1 issue
+2026-12-13 04:02:51,341 [    INFO] [160/162] sub-RatI4/sub-RatI4_ses-20200908-non_ecephys.nwb: 1 issue
+2026-12-13 04:02:51,557 [    INFO] [161/162] sub-RatI4/sub-RatI4_ses-20201210-ictal2_ecephys.nwb: 1 issue
+2026-12-13 04:02:52,986 [    INFO] [162/162] sub-RatI4/sub-RatI4_ses-20201204-ictal8_ecephys.nwb: 1 issue
+2026-12-13 04:02:54,191 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 324
+By severity:
+  ERROR: 162
+  INFO: 162
+By validator:
+  dandi: 162
+  nwbinspector: 162
+By standard:
+  DANDI-LAYOUT: 162
+  N/A: 162
+2026-12-13 04:02:54,191 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.00.45Z-3862.log
+2026-12-13 04:02:55,029 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.02.55Z-40066.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
